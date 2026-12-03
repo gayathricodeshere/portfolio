@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sri Gayathri Devi B | Software Developer Portfolio</title>
+<meta name="description" content="Portfolio of Sri Gayathri Devi B, Computer Science Engineering student, aspiring software developer, full-stack developer, and technology enthusiast.">
+<meta property="og:title" content="Sri Gayathri Devi B | Software Developer Portfolio"><meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f5;--s:#fff;--b:#e3e3df;--t:#16181a;--m:#6a6e73;--a:#6d4ae0;--as:#6d4ae014;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101214;--s:#171a1d;--b:#262a2e;--t:#ececea;--m:#8b9096;--a:#a78bfa;--as:#a78bfa1a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101214;--s:#171a1d;--b:#262a2e;--t:#ececea;--m:#8b9096;--a:#a78bfa;--as:#a78bfa1a;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}html{scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--t);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}.mono,code{font-family:'JetBrains Mono',monospace}
+.w{max-width:760px;margin:0 auto;padding:0 22px;width:100%}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--b);padding-top:env(safe-area-inset-top,0px)}
+header .w{display:flex;align-items:center;gap:6px;height:60px}
+.logo{font-weight:700;font-size:18px;margin-right:auto}.logo span{color:var(--a)}
+.nv{display:flex;gap:2px}.nv a,.ib{padding:7px 12px;border-radius:8px;font-size:14px;color:var(--m);transition:.15s;background:none;border:0;cursor:pointer;font-family:inherit}
+.nv a:hover,.nv a.on,.ib:hover{color:var(--t);background:var(--as)}
+.kb{font:12px 'JetBrains Mono';border:1px solid var(--b);border-radius:8px;padding:6px 10px;color:var(--m);background:var(--s);cursor:pointer}
+#mb{display:none;font-size:20px;min-width:44px;min-height:44px}
+main{flex:1;padding:56px 0 40px}.v{display:none}.v.on{display:block}.v.on>*{animation:up .6s cubic-bezier(.2,.7,.2,1) both}.v.on>:nth-child(2){animation-delay:.08s}.v.on>:nth-child(3){animation-delay:.16s}.v.on>:nth-child(4){animation-delay:.24s}.v.on>:nth-child(5){animation-delay:.32s}.v.on>:nth-child(n+6){animation-delay:.4s}
+body::before{content:"";position:fixed;top:-160px;right:-120px;width:520px;height:520px;background:radial-gradient(circle,var(--as),transparent 65%);pointer-events:none;z-index:-1;animation:dr 16s ease-in-out infinite alternate}@keyframes dr{to{transform:translate(-70px,50px)}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:-.03em;margin:0 0 18px}h1 em{font-style:normal;color:var(--a)}
+h2{font-size:22px;letter-spacing:-.02em;margin:48px 0 6px}h3{margin:0;font-size:17px}.sub{color:var(--m);margin:0 0 20px}.m{color:var(--m)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:10px;border:1px solid var(--b);background:var(--s);font:500 14px Inter;color:var(--t);cursor:pointer;transition:.2s}
+.btn:hover{border-color:var(--a);transform:translateY(-1px)}.btn.p{background:var(--t);color:var(--bg);border-color:var(--t)}
+.sc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0}
+.card{background:var(--s);border:1px solid var(--b);border-radius:14px;padding:18px;transition:.2s}a.card:hover,.card.h:hover{border-color:var(--a);transform:translateY(-3px);box-shadow:0 12px 30px -14px var(--a)}
+.card small{display:block;color:var(--m);font-size:13px}.card b{font-size:15px}
+.stat{font-size:14px;color:var(--m);padding:14px 0;border-top:1px solid var(--b);border-bottom:1px solid var(--b)}.stat b{color:var(--t)}
+.tag{display:inline-block;font:12px 'JetBrains Mono';padding:2px 9px;border-radius:6px;background:var(--as);color:var(--a);margin:0 6px 6px 0}.tag.n{background:var(--b);color:var(--m)}
+.pj{display:grid;gap:14px}.pj .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.code{background:var(--bg);border:1px solid var(--b);border-radius:10px;padding:12px 14px;font:12.5px/1.7 'JetBrains Mono',monospace;color:var(--m);overflow-x:auto;white-space:pre}.code b{color:var(--a);font-weight:500}
+ul.f{margin:6px 0;padding-left:18px;color:var(--m);font-size:15px}
+.li{display:flex;justify-content:space-between;gap:14px;padding:16px 0;border-bottom:1px solid var(--b)}.li:last-child{border:0}.li span:last-child{color:var(--m);font-size:14px;white-space:nowrap}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;color:var(--m);margin:14px 0 6px}input,textarea{width:100%;background:var(--s);color:var(--t);border:1px solid var(--b);border-radius:10px;padding:12px;font:inherit}
+input:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:2px}input.bad,textarea.bad{border-color:#e5484d}.er{color:#e5484d;font-size:13px;min-height:18px}
+.ok{display:none;margin-top:14px;padding:12px 14px;border-radius:10px;border:1px solid #30a46c88;color:#30a46c}
+footer{border-top:1px solid var(--b);padding:26px 0;color:var(--m);font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}footer a{margin-right:14px}footer a:hover{color:var(--a)}
+#pal{position:fixed;inset:0;z-index:50;background:#0008;display:none;align-items:flex-start;justify-content:center;padding:14vh 16px}#pal.on{display:flex}
+#pal .bx{width:100%;max-width:520px;background:var(--s);border:1px solid var(--b);border-radius:14px;overflow:hidden}
+#pal input{border:0;border-bottom:1px solid var(--b);border-radius:0;padding:16px}#pal a{display:flex;justify-content:space-between;padding:11px 16px;font-size:14px}#pal a.sel,#pal a:hover{background:var(--as)}#pal .hint{padding:9px 16px;font:11px 'JetBrains Mono';color:var(--m);border-top:1px solid var(--b)}
+@media(max-width:720px){.nv{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:10px;border-bottom:1px solid var(--b)}.nv.open{display:flex}.nv a{padding:13px}#mb{display:block}.kb{display:none}.sc,.g2{grid-template-columns:1fr}.li{flex-direction:column;gap:2px}main{padding-top:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="w"><a href="#home" class="logo">Gayathri<span>.</span></a>
+<nav class="nv" id="nv" aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#more">More</a><a href="#contact">Contact</a></nav>
+<button class="kb" id="kb" aria-label="Open search">⌘ K</button><button class="ib" id="th" aria-label="Toggle theme">◐</button><button class="ib" id="mb" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main><div class="w">
+
+<section class="v" id="v-home">
+<h1>Hi, I’m Sri Gayathri Devi B.<br><em>Aspiring Software Engineer</em></h1>
+<p class="m" style="font-size:18px;max-width:600px">Pre-final year Computer Science Engineering student building full-stack applications with Node.js, Express, and SQLite, and exploring AI-powered software. Seeking a software development internship.</p>
+<p><span class="tag">● Open to internship opportunities</span><span class="tag n" id="ty"></span></p>
+<div class="row"><a class="btn p" href="resume.pdf" download>Download resume</a><a class="btn" href="#projects">View projects</a></div>
+<div class="sc">
+<a class="card" href="https://github.com/gayathricodeshere" target="_blank" rel="noopener"><b>GitHub</b><small>@gayathricodeshere</small><small>Full-stack &amp; Python projects</small></a>
+<a class="card" href="https://www.linkedin.com/in/gayathri-devi-baskar/" target="_blank" rel="noopener"><b>LinkedIn</b><small>in/gayathri-devi-baskar</small></a>
+<a class="card" href="https://leetcode.com/u/gayucodes/" target="_blank" rel="noopener"><b>LeetCode</b><small>@gayucodes</small><small>Practising DSA</small></a></div>
+<a class="btn" href="mailto:gayathricse057@gmail.com">Get in touch →</a>
+
+<h2>Things I’ve built</h2><p class="sub">Projects from my GitHub.</p><div class="pj" id="hp"></div>
+<p><a class="btn" href="#projects">More projects →</a></p>
+
+</section>
+
+<section class="v" id="v-projects"><h1>Projects</h1><p class="sub">Verified against my public GitHub repositories.</p><div class="pj" id="ap"></div>
+<h2>More on GitHub</h2><div class="g2" id="mp"></div><div class="row"><a class="btn p" href="https://github.com/gayathricodeshere" target="_blank" rel="noopener">All repositories →</a></div></section>
+
+<section class="v" id="v-skills"><h1>Skills</h1><p class="sub">What I work with today.</p><div id="sk"></div></section>
+
+<section class="v" id="v-about"><h1>About</h1><p class="m">I’m Sri Gayathri Devi B, a pre-final year Computer Science Engineering student at Muthayammal Engineering College. I have built projects involving frontend and full-stack development. I enjoy solving problems, exploring technologies, and creating practical applications that make tasks easier. I’m continuously strengthening my technical skills and looking forward to opportunities where I can contribute, learn, and grow as a software developer.</p></section>
+
+<section class="v" id="v-more"><h1>More</h1>
+<h2 style="margin-top:20px">Education</h2>
+<div class="card" style="margin-bottom:12px"><div class="li" style="padding:0;border:0"><span><b>B.E. Computer Science and Engineering</b><br><span class="m">Muthayammal Engineering College, Rasipuram</span></span><span>2024–2028 · CGPA 9.14/10</span></div></div>
+<div class="card" style="margin-bottom:12px"><div class="li" style="padding:0;border:0"><span><b>HSC</b><br><span class="m">RC Sacred Heart Higher Secondary School, Rasipuram</span></span><span>2024 · 86.16%</span></div></div>
+<div class="card"><div class="li" style="padding:0;border:0"><span><b>SSLC</b><br><span class="m">RC Sacred Heart Higher Secondary School, Rasipuram</span></span><span>2022 · 85.8%</span></div></div>
+<h2>Certifications</h2><div class="card"><div class="li" style="padding-top:0"><span><b>Programming in Java</b></span><span>NPTEL</span></div><div class="li" style="padding-bottom:0"><span><b>100 Days of Code: The Complete Python Pro Bootcamp</b></span><span>Udemy</span></div></div>
+<h2>Beyond the classroom</h2><div id="ac2"></div>
+<h2>What I’m exploring</h2><p id="ex"></p>
+<h2>Coding profiles</h2><div class="row"><a class="btn" href="https://github.com/gayathricodeshere" target="_blank" rel="noopener">GitHub →</a><a class="btn" href="https://leetcode.com/u/gayucodes/" target="_blank" rel="noopener">LeetCode →</a></div></section>
+
+<section class="v" id="v-contact"><h1>Let’s connect.</h1>
+<p class="m">I’m always excited to explore ideas, build useful applications, learn from others, and connect with people in technology. If you have an opportunity, project idea, or just want to connect, feel free to reach out.</p>
+<div class="card" style="margin-top:20px"><small>Email</small><a href="mailto:gayathricse057@gmail.com"><b>gayathricse057@gmail.com</b></a></div>
+<p class="m" style="margin:14px 0 0">Rasipuram, Namakkal, Tamil Nadu, India</p>
+<div class="row"><a class="btn" href="https://www.linkedin.com/in/gayathri-devi-baskar/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/gayathricodeshere" target="_blank" rel="noopener">GitHub</a><a class="btn" href="resume.pdf" download>Resume</a></div>
+<form id="fm" novalidate class="card" style="margin-top:10px"><label for="n" style="margin-top:0">Name</label><input id="n" autocomplete="name"><div class="er" id="en"></div><label for="e">Email</label><input id="e" type="email" autocomplete="email"><div class="er" id="ee"></div><label for="mg">Message</label><textarea id="mg" rows="5"></textarea><div class="er" id="em"></div>
+<button class="btn p" type="submit">Send message</button><div class="ok" id="ok" role="status">Your email app should open with this message ready. It isn’t sent until you press send there.</div></form></section>
+
+</div></main>
+<footer><div class="w"><span>© <span id="yr"></span> Sri Gayathri Devi B. Designed &amp; developed by Sri Gayathri Devi B.</span><span><a href="https://github.com/gayathricodeshere" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/gayathri-devi-baskar/" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/gayucodes/" target="_blank" rel="noopener">LeetCode</a><a href="mailto:gayathricse057@gmail.com">Email</a><a href="#home">Top ↑</a></span></div></footer>
+<div id="pal" role="dialog" aria-label="Search"><div class="bx"><input id="pi" placeholder="Search pages and links…" aria-label="Search"><div id="pl"></div><div class="hint">↑↓ navigate · ↵ select · esc close</div></div></div>
+<script>
+const $=s=>document.querySelector(s),GH="https://github.com/gayathricodeshere/";
+const PROJECTS=[
+{t:"freelance-logger",n:"Freelance Work Tracker with PDF Invoice Generator",st:"Completed",s:["Node.js","Express.js","SQLite","Vanilla JavaScript","PDFKit","JWT"],d:"A full-stack application designed to help freelancers manage clients and projects, track working hours, monitor earnings, and generate PDF invoices efficiently.",f:["Client and project management","Work-hour tracking with live timer","Earnings summary dashboard","PDF invoice generation","JWT-based authentication"],gh:GH+"freelance-logger",code:"<b>$</b> client → project → timer\n<b>$</b> earnings summary ✓\n<b>$</b> invoice.pdf generated"},
+{t:"grocery-management-system",n:"Grocery Management System",st:"Completed",s:["HTML","CSS","JavaScript"],d:"A grocery inventory and billing management system built with HTML, CSS, and JavaScript.",f:["Inventory management","Billing"],gh:GH+"grocery-management-system",code:"<b>inventory</b>  items · stock\n<b>billing</b>    cart → total"}];
+const LISTED=[
+{n:"Task Manager Web App",st:"Listed on resume · repo not linked",s:["HTML","CSS","JavaScript"],d:"A responsive task management web application to create, update, delete, and track tasks through a clean interface."},
+{n:"AI-Powered Industrial Symbiosis for MSMEs",st:"Concept",s:["Stack to be confirmed"],d:"An AI platform concept to help MSMEs exchange, reuse, and optimize industrial resources, turning one business’s surplus or byproducts into valuable inputs for another."}];
+const MORE=[["to-do-list","Python","A simple command-line to-do list application built in Python."],["mec-chatbot","Python","Python repository. Description not added yet."],["chatpdf","Python","Python repository. Description not added yet."],["supportgenie","Python","Python repository. Description not added yet."]];
+const SK={"Languages":["Java","Python","C","JavaScript"],"Web":["HTML","CSS","JavaScript","Node.js","Express.js"],"Database":["SQLite","SQL"],"AI & data tools":["Google Colab","Jupyter Notebook"],"Tools":["Git","GitHub","VS Code"],"CS fundamentals":["Data Structures and Algorithms","Object-Oriented Programming","Database Management Systems","Operating Systems","Computer Networks","Software Engineering","Web Technologies"]};
+const AC=[["Quantum Computing paper presentation","Polyfiesta ’25, KSR College of Engineering"],["Hackathon","Dakshaa, KSR College of Engineering"],["TechMaster Quiz Challenge 2026","Sri Ramakrishna Engineering College"],["AI for Beginners webinar","Indian Info Tech"]];
+const EX=["Full-stack development","Artificial intelligence","AI applications","Backend development","Data structures and algorithms","Problem solving","Software development","Building practical applications"];
+const tg=(a,c)=>a.map(x=>`<span class="tag ${c||""}">${x}</span>`).join("");
+const card=p=>`<article class="card h"><div class="top"><h3>${p.t||p.n}</h3><span class="tag n">${p.st}</span></div>${p.t?`<p class="m" style="margin:2px 0">${p.n}</p>`:""}<p class="m" style="margin:8px 0">${p.d}</p>${p.f?`<ul class="f">${p.f.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}${p.code?`<div class="code">${p.code}</div>`:""}<div style="margin-top:12px">${tg(p.s)}</div>${p.gh?`<a class="btn" href="${p.gh}" target="_blank" rel="noopener">GitHub →</a>`:""}</article>`;
+$("#hp").innerHTML=PROJECTS.map(card).join("");$("#ap").innerHTML=PROJECTS.concat(LISTED).map(card).join("");
+$("#mp").innerHTML=MORE.map(([n,l,d])=>`<a class="card" href="${GH+n}" target="_blank" rel="noopener"><span class="tag">${l}</span><h3>${n}</h3><small class="m">${d}</small></a>`).join("");
+$("#sk").innerHTML=Object.entries(SK).map(([k,v])=>`<div class="li"><span><b>${k}</b></span><span style="white-space:normal;text-align:right">${v.join(" · ")}</span></div>`).join("");
+const ac=AC.map(([a,b])=>`<div class="li"><span><b>${a}</b></span><span>${b}</span></div>`).join("");$("#ac2").innerHTML=ac;
+$("#ex").innerHTML=tg(EX);$("#yr").textContent=new Date().getFullYear();
+// typing
+const R=["Aspiring Software Developer","Full-Stack Developer","Problem Solver","Tech Enthusiast"],ty=$("#ty");let ri=0,ci=0,dl=0;
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)ty.textContent=R[0];else(function t(){const w=R[ri];ci+=dl?-1:1;ty.textContent=w.slice(0,ci)+"▍";let d=dl?30:70;if(!dl&&ci===w.length){dl=1;d=1500}else if(dl&&!ci){dl=0;ri=(ri+1)%R.length;d=300}setTimeout(t,d)})();
+// routing
+const V=["home","projects","skills","about","more","contact"],links=[...document.querySelectorAll("#nv a")];
+function route(){const h=location.hash.slice(1);const v=V.includes(h)?h:"home";document.querySelectorAll(".v").forEach(s=>s.classList.toggle("on",s.id==="v-"+v));links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));$("#nv").classList.remove("open");$("#mb").setAttribute("aria-expanded",false);scrollTo(0,0);document.title=(v==="home"?"":v[0].toUpperCase()+v.slice(1)+" | ")+"Sri Gayathri Devi B | Software Developer Portfolio"}
+addEventListener("hashchange",route);route();
+$("#mb").onclick=()=>{const o=$("#nv").classList.toggle("open");$("#mb").setAttribute("aria-expanded",o)};
+// theme
+$("#th").onclick=()=>{const d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;d.dataset.theme=dark?"light":"dark"};
+// palette
+const ITEMS=[...V.map(v=>[v[0].toUpperCase()+v.slice(1),"#"+v,"page"]),["GitHub","https://github.com/gayathricodeshere","link"],["LinkedIn","https://www.linkedin.com/in/gayathri-devi-baskar/","link"],["LeetCode","https://leetcode.com/u/gayucodes/","link"],["Email","mailto:gayathricse057@gmail.com","link"],["Resume","resume.pdf","file"],...PROJECTS.map(p=>[p.t,p.gh,"repo"]),...MORE.map(m=>[m[0],GH+m[0],"repo"])];
+let sel=0,cur=ITEMS;const pal=$("#pal"),pi=$("#pi");
+function draw(){const q=pi.value.toLowerCase();cur=ITEMS.filter(i=>i[0].toLowerCase().includes(q));sel=Math.min(sel,Math.max(cur.length-1,0));$("#pl").innerHTML=cur.map((i,k)=>`<a href="${i[1]}" class="${k===sel?"sel":""}" ${i[1][0]==="#"||i[1].startsWith("mailto")?"":'target="_blank" rel="noopener"'}><span>${i[0]}</span><span class="m mono">${i[2]}</span></a>`).join("")||'<div class="hint">No results</div>'}
+function op(){pal.classList.add("on");pi.value="";sel=0;draw();pi.focus()}function cl(){pal.classList.remove("on")}
+$("#kb").onclick=op;pal.onclick=e=>{if(e.target===pal||e.target.closest("a"))cl()};pi.oninput=draw;
+addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();op()}else if(pal.classList.contains("on")){if(e.key==="Escape")cl();else if(e.key==="ArrowDown"){sel=Math.min(sel+1,cur.length-1);draw();e.preventDefault()}else if(e.key==="ArrowUp"){sel=Math.max(sel-1,0);draw();e.preventDefault()}else if(e.key==="Enter"&&cur[sel]){document.querySelector("#pl a.sel").click()}}});
+// form
+$("#fm").onsubmit=ev=>{ev.preventDefault();const v={n:$("#n").value.trim(),e:$("#e").value.trim(),m:$("#mg").value.trim()};
+const er={n:v.n.length<2?"Please enter your name.":"",e:/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.e)?"":"Please enter a valid email address.",m:v.m.length<10?"Message should be at least 10 characters.":""};
+[["n","en","n"],["e","ee","e"],["mg","em","m"]].forEach(([i,o,k])=>{$("#"+o).textContent=er[k];$("#"+i).classList.toggle("bad",!!er[k])});
+if(Object.values(er).some(Boolean))return;
+location.href=`mailto:gayathricse057@gmail.com?subject=${encodeURIComponent("Portfolio message from "+v.n)}&body=${encodeURIComponent(v.m+"\n\n— "+v.n+" ("+v.e+")")}`;$("#ok").style.display="block"};
+</script></body></html>
